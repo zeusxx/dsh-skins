@@ -1,5 +1,5 @@
 /* Ink & Celadon · zeusxx · MIT
-   Palette adapted from OnePage by ivaneye (MIT). See licenses/OnePage-MIT.txt. */
+   Palette adapted from OnePage by ivaneye (MIT). See NOTICE in the Workshop or the bundled OnePage license in standalone releases. */
 
 :root {
   color: #3d3730;
@@ -105,8 +105,6 @@ body[data-ds-dark-theme] {
 
   /* 浮层（toast 用强调深青；tooltip 保持便签质感但换成暖奶油色） */
   --dsw-alias-toast-bg: #0e6e63;
-  --dsw-alias-tooltip-bg: #f7f0dd;
-  --dsw-alias-tooltip-fg: #3d3730;
 
   /* 组件特定 */
   --dsw-specific-bubble: #f3efe7;
@@ -154,6 +152,13 @@ body[data-ds-dark-theme] {
   --dsw-shadow-lv2: 0 4px 12px #3d37301a, 0 2px 4px #3d37300d;
   --dsw-shadow-lv3: 0 12px 32px #3d373024, 0 4px 8px #3d373014;
   --dsw-elevation-stroke-color: #3d37301a;
+}
+
+/* Tooltip tokens must override the host's body declarations. */
+body {
+  --dsw-alias-tooltip-bg: #f7f0dd;
+  --dsw-alias-tooltip-label: #3d3730;
+  --dsw-alias-tooltip-fg: var(--dsw-alias-tooltip-label);
 }
 
 /* ---------- L1: 暗色 · 暖棕·冷锚 ---------- */
@@ -251,7 +256,8 @@ body[data-ds-dark-theme] {
   /* 浮层 */
   --dsw-alias-toast-bg: #4a8a7d;
   --dsw-alias-tooltip-bg: #f2ead4;
-  --dsw-alias-tooltip-fg: #3a3531;
+  --dsw-alias-tooltip-label: #3a3531;
+  --dsw-alias-tooltip-fg: var(--dsw-alias-tooltip-label);
 
   /* 组件特定 */
   --dsw-specific-bubble: #2b2725;
