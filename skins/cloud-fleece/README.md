@@ -1,6 +1,6 @@
 # Cloud Fleece · 云绒
 
-[中文说明](README.zh.md) · [Release and ZIP](https://github.com/zeusxx/dsh-cloud-fleece/releases/tag/v1.0.0) · [All four scenes](https://github.com/zeusxx/dsh-cloud-fleece/blob/v1.0.0/README.md) · [Credits](NOTICE)
+[中文说明](README.zh.md) · [Release and ZIP](https://github.com/zeusxx/dsh-cloud-fleece/releases/tag/v1.0.1) · [All four scenes](https://github.com/zeusxx/dsh-cloud-fleece/blob/v1.0.1/README.md) · [Credits](NOTICE)
 
 A clay companion naps on the welcome screen and wakes up in the sidebar. At night she holds a star, then rests her cheeks in her hands to listen. All four illustrations load locally.
 

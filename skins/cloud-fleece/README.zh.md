@@ -1,6 +1,6 @@
 # 云绒 · Cloud Fleece
 
-[English](README.md) · [正式版与安装包](https://github.com/zeusxx/dsh-cloud-fleece/releases/tag/v1.0.0) · [四幅预览](https://github.com/zeusxx/dsh-cloud-fleece/blob/v1.0.0/README.zh-CN.md) · [来源和许可](NOTICE)
+[English](README.md) · [正式版与安装包](https://github.com/zeusxx/dsh-cloud-fleece/releases/tag/v1.0.1) · [四幅预览](https://github.com/zeusxx/dsh-cloud-fleece/blob/v1.0.1/README.zh-CN.md) · [来源和许可](NOTICE)
 
 白天，公仔趴在袖子上打盹，开始对话后在侧栏揉揉眼睛。夜里，她先抱着星星等你，再趴到云垫上，托着脸听你说。四幅黏土风插画均在本地加载。
 
